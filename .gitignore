@@ -1,0 +1,54 @@
+# Maven
+target/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.sts4-cache/
+
+# VS Code
+.vscode/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local secret configuration
+application-local.properties
+application-secret.properties
+application-secret.yml
+
+# Firebase service-account credentials
+**/service-account*.json
+**/firebase-adminsdk*.json
+**/*serviceAccount*.json
+
+# Private keys and certificates
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Keep local application configuration private
+src/main/resources/application.properties
+
+
+# Backend uploaded property images and videos
+uploads/
+
+# Combined source-code backup
+all_code_backend.txt
+
+# Generated files
+target/
+all_code*
